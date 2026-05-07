@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+*.env
+apps/backend/.env
+apps/frontend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local storage / uploaded files
+storage/uploads/*
+storage/processed/*
+storage/exports/*
+storage/datasets/*
+apps/backend/storage/uploads/*
+apps/backend/storage/processed/*
+apps/backend/storage/exports/*
+apps/backend/storage/datasets/*
+
+# Keep empty folders
+!storage/uploads/.gitkeep
+!storage/processed/.gitkeep
+!storage/exports/.gitkeep
+!storage/datasets/.gitkeep
+!apps/backend/storage/uploads/.gitkeep
+!apps/backend/storage/processed/.gitkeep
+!apps/backend/storage/exports/.gitkeep
+!apps/backend/storage/datasets/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db

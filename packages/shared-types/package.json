@@ -1,0 +1,8 @@
+{
+  "name": "@llmwiki/shared-types",
+  "version": "0.1.0",
+  "description": "Shared TypeScript types for LLM Wiki Knowledge OS",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {}
+}
